@@ -1,10 +1,13 @@
-<img width="2752" height="1536" alt="Gemini_Generated_Image_nwczk0nwczk0nwcz (2)" src="https://github.com/user-attachments/assets/84a15da8-00eb-4f73-84de-65f17affe147" />
 #  AL-REMAL
-شركه تطوير عقاري 
+
+<img width="2752" height="1536" alt="Gemini_Generated_Image_33s19733s19733s1" src="https://github.com/user-attachments/assets/f0525046-da40-4afb-988f-b40098e8fe58" />
+
+
+#شركه تطوير عقاري 
 
 انشاء هويه بصريه ومحتوي وتصميمات وفيديوهات لمده شهر لشركه تتطوير عقاري وتشطيبات ودكورات باستخدام ال AI وبرامج الفوتوشوب وال editing  
 
-Team Members:( HAger Mohamed (team leader))
+#Team Members:( HAger Mohamed (team leader))
              (Moaz Ahmed)
              (Aml Atef)
              (Jihad Khaled)
@@ -13,7 +16,7 @@ Team Members:( HAger Mohamed (team leader))
 
              work plan ( 15تصميم \ 15 فيديو في الشهر ) 
 
-             Responsibilities : 
+             # Responsibilities : 
               نوران (ستراتجي ) 
               هاجر (كونتينت كاليندر)
               جهاد (دراسه المنافسين )
@@ -22,7 +25,7 @@ Team Members:( HAger Mohamed (team leader))
               ساره (تغذيه بصريه لمحتوي ذو صله)
 
 
-              KPIS: ENGAGEMENT REATE 
+             # KPIS: ENGAGEMENT REATE 
                     REACH
                     IMPRESSIONS
                     VIDEO VIEWS & WATCH TIME
@@ -30,9 +33,9 @@ Team Members:( HAger Mohamed (team leader))
                     CTR
 
 
-                    INSTRUCTOR : MOHAMED ALASWAD
+                    #INSTRUCTOR : MOHAMED ALASWAD
 
 
 
-                  PROJECT FILES: https://drive.google.com/drive/folders/1AQrIK6fmmrObAVw9hPLii2eE4nFyD6oX?usp=drive_link 
+                 # PROJECT FILES:https://drive.google.com/drive/folders/1AQrIk6fmmrObAVw9hPlii2eE4nFyD6oX?hl=ar
 
